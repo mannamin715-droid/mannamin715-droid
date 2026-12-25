@@ -21,5 +21,5 @@ I'm a Cybersecurity student at Temple University, CompTIA Security+ and Network+
 - Google Cybersecurity Professional Certificate
 
 ### 📫 Connect With Me
-- [LinkedIn](https:www.linkedin.com/in/mann-amin-540a1a3b3)
+ - [LinkedIn](https://www.linkedin.com/in/mann-amin-540a1a3b3/)
 - Email: mannamin715@gmail.com
