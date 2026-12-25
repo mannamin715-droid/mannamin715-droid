@@ -13,7 +13,7 @@ I'm a Cybersecurity student at Temple University, CompTIA Security+ and Network+
 - **Security:** Splunk, Wazuh, Wireshark, Nmap
 - **Networking:** TCP/IP, DNS, DHCP, VLANs, Routing & Switching
 - **Systems:** Linux, Windows, macOS
-- **Tools:** Git, GitHub, VS Code, Net Beans 
+- **Tools:** Git, GitHub, VS Code, NetBeans 
 
 ### 📜 Certifications
 - CompTIA Security+
