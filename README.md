@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**mannamin715-droid/mannamin715-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mann Amin 👋
 
-Here are some ideas to get you started:
+I'm a Cybersecurity student at Temple University, CompTIA Security+ and Network+ certified. I'm passionate about network security, cloud security, and threat detection.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Currently Working On
+- Cybersecurity projects and hands-on security labs
+- SOC detection and incident response
+- Networking and cloud security
+
+### 🛠️ Technical Skills & Tools
+- **Languages:** Python, Java, C, SQL, Bash
+- **Security:** Splunk, Wazuh, Wireshark, Nmap
+- **Networking:** TCP/IP, DNS, DHCP, VLANs, Routing & Switching
+- **Systems:** Linux, Windows, macOS
+- **Tools:** Git, GitHub, VS Code, Net Beans 
+
+### 📜 Certifications
+- CompTIA Security+
+- CompTIA Network+
+- Google Cybersecurity Professional Certificate
+
+### 📫 Connect With Me
+- [LinkedIn](https:www.linkedin.com/in/mann-amin-540a1a3b3)
+- Email: mannamin715@gmail.com
